@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&display=swap');
 
 :root {
     --paper: #f2dcce;
@@ -7,6 +7,8 @@
     --ink-soft: #5c4f49;
     --rust: #b54534;
     --rule: #231d1b;
+    --font-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
 }
 
 * {
@@ -20,7 +22,7 @@ html {
 }
 
 body {
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: var(--font-body);
     background-color: var(--paper);
     background-image:
         radial-gradient(rgba(80, 52, 38, 0.11) 0.7px, transparent 0.7px),
@@ -35,6 +37,14 @@ body {
 a {
     text-decoration: none;
     color: inherit;
+    font-family: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
 }
 
 .site-header {
@@ -48,11 +58,11 @@ a {
 }
 
 .logo {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: var(--font-display);
     font-style: italic;
     font-weight: 800;
-    font-size: 34px;
-    letter-spacing: 0.5px;
+    font-size: 36px;
+    letter-spacing: 0.3px;
     color: var(--ink);
 }
 
@@ -64,9 +74,11 @@ a {
 }
 
 .navigation a {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 1.5px;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.8px;
     text-transform: uppercase;
     padding-bottom: 2px;
     border-bottom: 1px solid transparent;
@@ -92,24 +104,28 @@ a {
 
 .eyebrow,
 .section-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 3px;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--ink-soft);
 }
 
 .hero h1 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(44px, 8vw, 96px);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(46px, 8.2vw, 98px);
     font-weight: 800;
-    line-height: 0.98;
+    line-height: 0.96;
     margin: 22px 0;
     text-transform: uppercase;
 }
 
 .hero-description {
-    font-size: 22px;
+    font-family: var(--font-body);
+    font-size: 23px;
     font-style: italic;
     max-width: 620px;
     margin: 0 auto 32px;
@@ -122,233 +138,11 @@ a {
     color: var(--ink);
     padding: 12px 28px;
     border: 2px solid var(--ink);
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 1.5px;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
     box-shadow: 4px 4px 0 var(--ink);
     transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
-}
-
-.main-button:hover {
-    background: var(--rust);
-    color: var(--paper-light);
-    transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0 var(--ink);
-}
-
-.intro {
-    text-align: center;
-    max-width: 780px;
-    margin: 0 auto;
-    padding: 75px 20px;
-}
-
-.intro h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-style: italic;
-    font-size: clamp(30px, 4.5vw, 46px);
-    line-height: 1.15;
-    margin: 16px 0;
-}
-
-.intro > p:last-child {
-    font-size: 21px;
-}
-
-.categories,
-.latest {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 65px 4%;
-    text-align: center;
-    border-top: 2px solid var(--rule);
-}
-
-.categories h2,
-.latest h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(30px, 4.5vw, 48px);
-    text-transform: uppercase;
-    margin: 12px 0 38px;
-}
-
-.category-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.category-card {
-    position: relative;
-    padding: 28px 24px;
-    min-height: 195px;
-    text-align: left;
-    background: var(--paper-light);
-    border: 2px solid var(--ink);
-    outline: 1px solid var(--ink);
-    outline-offset: -6px;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.category-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 6px 6px 0 var(--ink);
-}
-
-.category-card span {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    color: var(--rust);
-    font-weight: 500;
-}
-
-.category-card h3 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 28px;
-    margin-top: 26px;
-    border-bottom: 1px solid rgba(35, 29, 27, 0.25);
-    padding-bottom: 8px;
-}
-
-.category-card p {
-    font-size: 17px;
-    font-style: italic;
-    margin-top: 10px;
-    color: var(--ink-soft);
-}
-
-#latest-posts {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-    text-align: left;
-}
-
-.post-card {
-    padding: 26px;
-    background: var(--paper-light);
-    border: 2px solid var(--ink);
-    box-shadow: 5px 5px 0 var(--ink);
-}
-
-.post-card h3 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 26px;
-    line-height: 1.2;
-}
-
-.post-card h3 a:hover {
-    color: var(--rust);
-}
-
-.post-card p {
-    margin-top: 10px;
-    font-size: 18px;
-}
-
-.single-post {
-    max-width: 820px;
-    margin: 0 auto;
-    padding: 60px 24px;
-}
-
-.single-post > a {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 1px;
-}
-
-.single-post article {
-    margin-top: 26px;
-    padding: 42px;
-    background: var(--paper-light);
-    border: 2px solid var(--ink);
-    box-shadow: 7px 7px 0 var(--ink);
-}
-
-.single-post article h1 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(34px, 6vw, 56px);
-    line-height: 1.08;
-}
-
-.single-post article p {
-    margin: 18px 0;
-    font-size: 20px;
-}
-
-.site-footer {
-    text-align: center;
-    padding: 55px 20px;
-    background: var(--ink);
-    color: var(--paper);
-    border-top: 3px solid var(--rule);
-}
-
-.site-footer h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-style: italic;
-    font-size: 40px;
-}
-
-.site-footer p {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 2px;
-    margin-top: 8px;
-}
-
-.footer-links {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-    margin: 22px 0;
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-}
-
-@media (max-width: 800px) {
-    .site-header {
-        flex-wrap: wrap;
-    }
-
-    .menu-toggle {
-        display: block;
-        border: none;
-        background: none;
-        font-size: 26px;
-        color: var(--ink);
-        cursor: pointer;
-    }
-
-    .navigation {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        padding-top: 16px;
-    }
-
-    .navigation.active {
-        display: flex;
-    }
-
-    .category-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 480px) {
-    .category-grid,
-    #latest-posts {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        padding: 65px 16px;
-    }
-
-    .single-post article {
-        padding: 24px;
-    }
 }
