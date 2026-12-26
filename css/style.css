@@ -106,7 +106,7 @@ a {
 }
 
 .hero h1 {
-    font-family: 'Shrikhand', cursive;
+  font-family: 'Transcity', sans-serif;
     font-size: clamp(48px, 9vw, 110px);
     line-height: 1;
     margin: 30px 0;
@@ -150,7 +150,7 @@ a {
 }
 
 .intro h2 {
-    font-family: 'Shrikhand', cursive;
+   font-family: 'Transcity', sans-serif;
     font-size: clamp(30px, 5vw, 48px);
     font-weight: 400;
     line-height: 1.2;
@@ -218,7 +218,7 @@ a {
 }
 
 .category-card h3 {
-    font-family: 'Shrikhand', cursive;
+   font-family: 'Transcity', sans-serif;
     font-size: 30px;
     font-weight: 400;
     line-height: 1.2;
