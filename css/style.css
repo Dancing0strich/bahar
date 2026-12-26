@@ -1,5 +1,19 @@
 
-/* GENERAL SETTINGS */
+/* BAHAR — GROOVY Y2K MAGAZINE */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Fredoka:wght@400;500;600;700&family=Shrikhand&display=swap');
+
+:root {
+    --cream: #fff6df;
+    --coral: #ff705e;
+    --yellow: #ffdc52;
+    --mint: #9de0bd;
+    --pink: #f5a8cc;
+    --blue: #a8d9f4;
+    --purple: #c5a8ee;
+    --ink: #252020;
+    --white: #fffdf7;
+}
 
 * {
     margin: 0;
@@ -12,10 +26,11 @@ html {
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #fffaf0;
-    color: #292329;
+    font-family: 'DM Serif Display', Georgia, serif;
+    background: var(--cream);
+    color: var(--ink);
     line-height: 1.7;
+    overflow-x: hidden;
 }
 
 a {
@@ -29,15 +44,16 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 6%;
-    background: white;
-    border-bottom: 2px solid #292329;
+    padding: 20px 6%;
+    background: var(--yellow);
+    border-bottom: 3px solid var(--ink);
 }
 
 .logo {
-    font-size: 30px;
-    font-weight: 900;
-    letter-spacing: 3px;
+    font-family: 'Shrikhand', cursive;
+    font-size: 36px;
+    letter-spacing: 1px;
+    transform: rotate(-3deg);
 }
 
 .navigation {
@@ -47,12 +63,16 @@ a {
 }
 
 .navigation a {
-    font-size: 13px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
     font-weight: bold;
+    text-transform: uppercase;
+    transition: color .2s, transform .2s;
 }
 
 .navigation a:hover {
-    color: #ec5794;
+    color: var(--coral);
+    transform: rotate(-4deg);
 }
 
 .menu-toggle {
@@ -62,156 +82,261 @@ a {
 /* HERO */
 
 .hero {
+    position: relative;
     text-align: center;
-    padding: 110px 20px;
-    background: #f5b5d0;
+    padding: 120px 20px;
+    background: var(--pink);
+    border-bottom: 3px solid var(--ink);
+    overflow: hidden;
 }
 
 .eyebrow,
 .section-label {
-    font-size: 12px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
     font-weight: bold;
     letter-spacing: 3px;
+    text-transform: uppercase;
 }
 
 .hero h1 {
-    font-size: clamp(42px, 8vw, 85px);
-    line-height: 1.05;
-    margin: 25px 0;
-    font-weight: 900;
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(48px, 9vw, 110px);
+    line-height: 1;
+    margin: 30px 0;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-shadow: 4px 4px 0 var(--yellow);
 }
 
 .hero-description {
-    font-size: 17px;
-    margin-bottom: 30px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    margin-bottom: 35px;
 }
 
 .main-button {
     display: inline-block;
-    background: #292329;
-    color: white;
-    padding: 13px 28px;
-    border-radius: 30px;
+    background: var(--coral);
+    color: var(--ink);
+    padding: 14px 30px;
+    border: 2px solid var(--ink);
+    border-radius: 50px;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
     font-weight: bold;
+    box-shadow: 4px 4px 0 var(--ink);
+    transition: transform .2s, box-shadow .2s;
 }
 
 .main-button:hover {
-    background: white;
-    color: #292329;
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--ink);
 }
 
 /* INTRO */
 
 .intro {
     text-align: center;
-    max-width: 700px;
+    max-width: 750px;
     margin: auto;
-    padding: 90px 20px;
+    padding: 100px 20px;
 }
 
 .intro h2 {
-    font-size: 32px;
-    margin: 20px 0;
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.intro > p:last-child {
+    font-size: 19px;
 }
 
 /* CATEGORIES */
 
 .categories,
 .latest {
-    padding: 60px 6%;
+    padding: 80px 6%;
     text-align: center;
+    border-top: 3px solid var(--ink);
+}
+
+.categories {
+    background: var(--mint);
 }
 
 .categories h2,
 .latest h2 {
-    font-size: 35px;
-    margin: 15px 0 35px;
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 400;
+    margin: 15px 0 45px;
 }
 
 .category-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 25px;
 }
 
 .category-card {
-    padding: 35px 20px;
-    min-height: 190px;
+    position: relative;
+    padding: 35px 25px;
+    min-height: 220px;
     text-align: left;
-    border: 2px solid #292329;
-    transition: transform 0.2s;
+    border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+    transition: transform .25s, box-shadow .25s;
+}
+
+.category-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.category-card:nth-child(odd) {
+    transform: rotate(-1deg);
 }
 
 .category-card:hover {
-    transform: translateY(-7px) rotate(-1deg);
+    transform: translateY(-8px) rotate(0deg);
+    box-shadow: 10px 10px 0 var(--ink);
 }
 
 .category-card span {
+    font-family: 'DM Mono', monospace;
     font-size: 12px;
     font-weight: bold;
 }
 
 .category-card h3 {
-    font-size: 25px;
-    margin-top: 20px;
+    font-family: 'Shrikhand', cursive;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-top: 35px;
 }
 
 .category-card p {
-    font-size: 14px;
+    font-size: 15px;
+    margin-top: 8px;
 }
 
 /* CATEGORY COLORS */
 
-.music {
-    background: #f5b5d0;
-}
+.music { background: var(--pink); }
+.art { background: var(--purple); }
+.books { background: var(--blue); }
+.food { background: var(--yellow); }
+.diary { background: var(--coral); }
+.academia { background: var(--mint); }
 
-.art {
-    background: #c9b9f1;
-}
+/* LATEST POSTS */
 
-.books {
-    background: #b7d9f3;
+.latest {
+    background: var(--cream);
 }
-
-.food {
-    background: #f6d48f;
-}
-
-.diary {
-    background: #c8e4a8;
-}
-
-.academia {
-    background: #f3b69f;
-}
-
-/* LATEST */
 
 #latest-posts {
-    padding: 35px;
-    background: white;
-    border: 2px solid #292329;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    text-align: left;
+}
+
+.post-card {
+    padding: 30px;
+    background: var(--white);
+    border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+    transition: transform .2s;
+}
+
+.post-card:hover {
+    transform: translateY(-6px);
+}
+
+.post-card h3 {
+    font-family: 'Shrikhand', cursive;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.post-card h3 a:hover {
+    color: var(--coral);
+}
+
+.post-card p {
+    margin-top: 12px;
+}
+
+/* SINGLE POST */
+
+.single-post {
+    max-width: 850px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+.single-post > a {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.single-post article {
+    margin-top: 40px;
+    padding: 45px;
+    background: var(--white);
+    border: 3px solid var(--ink);
+    box-shadow: 8px 8px 0 var(--ink);
+}
+
+.single-post article h1 {
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(36px, 7vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.single-post article p {
+    margin: 20px 0;
 }
 
 /* FOOTER */
 
 .site-footer {
     text-align: center;
-    padding: 50px 20px;
-    background: #292329;
-    color: white;
+    padding: 65px 20px;
+    background: var(--ink);
+    color: var(--cream);
+    border-top: 4px solid var(--yellow);
 }
 
 .site-footer h2 {
-    font-size: 35px;
+    font-family: 'Shrikhand', cursive;
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.site-footer p {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
 }
 
 .footer-links {
     display: flex;
     justify-content: center;
     gap: 25px;
-    margin: 20px;
+    margin: 25px;
+    font-family: 'DM Mono', monospace;
 }
 
 /* MOBILE */
@@ -226,7 +351,7 @@ a {
         display: block;
         border: none;
         background: none;
-        font-size: 25px;
+        font-size: 28px;
         cursor: pointer;
     }
 
@@ -248,11 +373,16 @@ a {
 
 @media (max-width: 480px) {
 
-    .category-grid {
+    .category-grid,
+    #latest-posts {
         grid-template-columns: 1fr;
     }
 
     .hero {
-        padding: 75px 15px;
+        padding: 85px 15px;
+    }
+
+    .single-post article {
+        padding: 25px;
     }
 }
