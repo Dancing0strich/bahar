@@ -49,8 +49,13 @@ async function loadPosts() {
             const article = document.createElement("article");
             article.className = "post-card";
 
-            const heading = document.createElement("h3");
-            heading.textContent = title;
+          const heading = document.createElement("h3");
+const titleLink = document.createElement("a");
+
+titleLink.href = `post.html?post=${encodeURIComponent(file.name)}`;
+titleLink.textContent = title;
+
+heading.appendChild(titleLink);
 
             const label = document.createElement("p");
             label.textContent = category;
