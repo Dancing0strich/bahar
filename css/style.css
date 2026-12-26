@@ -42,25 +42,39 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 5% 28px;
+    padding: 20px 5%;
     background-color: var(--paper-light);
     border-bottom: 2px solid var(--rule);
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* لایه تور روی پس‌زمینه هدر */
+.site-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/lace-trim.png");
+    background-repeat: repeat-x;
+    background-position: left center;
+    background-size: auto 120%;
+    filter: invert(1);
+    mix-blend-mode: multiply;
+    opacity: 0.45;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.site-header > * {
+    position: relative;
+    z-index: 1;
+    background: rgba(248, 235, 226, 0.72);
+    padding: 4px 10px;
+    border-radius: 4px;
 }
 
 .site-header::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 10000px;
-    background-image: url("../images/lace-trim.png");
-    background-repeat: repeat-x;
-    background-position: center -252px;
-    background-size: 320px 560px;
-    filter: invert(1) brightness(0.25) contrast(1.6);
-    mix-blend-mode: multiply;
-    pointer-events: none;
+    display: none;
 }
 
 .logo {
