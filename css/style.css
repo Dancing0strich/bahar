@@ -9,15 +9,15 @@
     font-style: normal;
 }
 :root {
-    --cream: #f2dcce;;
-    --coral: #ff705e;
-    --yellow: #ffdc52;
-    --mint: #9de0bd;
-    --pink: #f5a8cc;
-    --blue: #a8d9f4;
-    --purple: #c5a8ee;
-    --ink: #252020;
-    --white: #fffdf7;
+    --cream: #f2dcce;
+    --coral: #c98275;
+    --yellow: #e8c9a9;
+    --mint: #c5c8b0;
+    --pink: #dfb9b0;
+    --blue: #b8c5c9;
+    --purple: #c8b9c9;
+    --ink: #342a27;
+    --white: #fff8f1;
 }
 
 * {
