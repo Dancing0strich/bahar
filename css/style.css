@@ -395,4 +395,22 @@ body.home-page .site-header a {
 
 body.home-page .site-header a:hover {
     color: #f2dcce;
+}/* BAHAR IMAGE HEADER */
+
+.site-header {
+    background-color: #f2dcce !important;
+    background-image: url("../images/bahar-header.jpg") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #231d1b;
+    border-bottom: 3px solid #231d1b;
+}
+
+.site-header a {
+    color: #231d1b;
+}
+
+.site-header a:hover {
+    color: #b54534;
 }
