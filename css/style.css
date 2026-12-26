@@ -52,13 +52,14 @@ a {
     position: absolute;
     left: 0;
     right: 0;
-    bottom: -26px;
-    height: 56px;
+    bottom: 0;
+    height: 10000px;
     background-image: url("../images/lace-trim.png");
     background-repeat: repeat-x;
-    background-position: center -245px;
-    background-size: 520px 560px;
-    mix-blend-mode: screen;
+    background-position: center -252px;
+    background-size: 320px 560px;
+    filter: invert(1) brightness(0.25) contrast(1.6);
+    mix-blend-mode: multiply;
     pointer-events: none;
 }
 
