@@ -85,7 +85,8 @@ a {
     position: relative;
     text-align: center;
     padding: 120px 20px;
-    background: var(--pink);
+        background: #f2dcce;
+    
     border-bottom: 3px solid var(--ink);
     overflow: hidden;
 }
