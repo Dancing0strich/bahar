@@ -42,35 +42,9 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 36px 5%;
-    min-height: 150px;
-    background-color: #d8bfb2;
+    padding: 20px 5%;
+    background-color: var(--paper-light);
     border-bottom: 2px solid var(--rule);
-    overflow: hidden;
-    isolation: isolate;
-}
-
-.site-header::before {
-    content: "";
-    position: absolute;
-    inset: -20px;
-    background-image: url("../images/lace-trim.png");
-    background-repeat: repeat;
-    background-position: center;
-    background-size: 520px 520px;
-    mix-blend-mode: screen;
-    opacity: 0.92;
-    pointer-events: none;
-    z-index: 0;
-}
-
-.site-header > * {
-    position: relative;
-    z-index: 1;
-    background: transparent;
-    padding: 0;
-    border-radius: 0;
-    text-shadow: 0 1px 10px rgba(248, 235, 226, 0.95);
 }
 
 .logo {
