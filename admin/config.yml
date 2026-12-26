@@ -1,10 +1,9 @@
 
+
 backend:
-  name: github
-  repo: Dancing0strich/bahar
-  branch: main
-  base_url: https://decap-turbo.netlify.app
-  auth_endpoint: auth
+  name: turbo-github
+  turbo_site_id: 0290c20d-5afc-451d-b324-ea317219f3a1
+
 
 media_folder: "images/uploads"
 public_folder: "/bahar/images/uploads"
