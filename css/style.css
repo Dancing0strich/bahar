@@ -397,3 +397,20 @@ body.home-page {
     background-size: 5px 5px, 7px 7px;
     background-position: 0 0, 2px 3px;
 }
+/* BAHAR — FULL VINTAGE PAPER HOMEPAGE */
+
+body.home-page,
+body.home-page .site-header,
+body.home-page .hero,
+body.home-page .intro,
+body.home-page .categories,
+body.home-page .latest,
+body.home-page .category-card,
+body.home-page .site-footer {
+    background-color: #f2dcce;
+    background-image:
+        radial-gradient(rgba(120, 85, 65, 0.10) 0.7px, transparent 0.7px),
+        radial-gradient(rgba(255, 255, 255, 0.25) 0.8px, transparent 0.8px);
+    background-size: 5px 5px, 7px 7px;
+    background-position: 0 0, 2px 3px;
+}
