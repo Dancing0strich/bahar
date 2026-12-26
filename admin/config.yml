@@ -1,0 +1,27 @@
+
+backend:
+  name: github
+  repo: Dancing0strich/bahar
+  branch: main
+  base_url: https://decap-turbo.netlify.app
+  auth_endpoint: auth
+
+media_folder: "images/uploads"
+public_folder: "/bahar/images/uploads"
+
+site_url: https://dancing0strich.github.io/bahar
+
+collections:
+  - name: "posts"
+    label: "Posts"
+    folder: "content/posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Category", name: "category", widget: "select", options: ["Music", "Art", "Books", "Food", "Personal Diary", "Academia"] }
+      - { label: "Featured Image", name: "thumbnail", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
