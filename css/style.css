@@ -4,7 +4,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Fredoka:wght@400;500;600;700&family=Shrikhand&display=swap');
 @font-face {
     font-family: 'Transcity';
-    src: url('../fonts/Transcity.ttf') format('truetype');
+    src: url('../fonts/Transcity.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
