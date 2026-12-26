@@ -345,4 +345,10 @@ a {
     }
 
     .hero {
-        padding:
+        padding: 65px 16px;
+    }
+
+    .single-post article {
+        padding: 24px;
+    }
+}
