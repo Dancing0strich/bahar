@@ -439,8 +439,8 @@ body.home-page .category-card.academia {
 /* REAL BLACK LACE HEADER */
 
 body.home-page .site-header {
-    background-color: #211b1b;
-   background-image: url("../images/black-lace.png");
+    background-color: #211b1b !important;
+    background-image: url("../images/black-lace.png") !important;
     background-repeat: repeat;
     background-size: 180px auto;
     background-position: center;
